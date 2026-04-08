@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Ana Carolina Mendes",
+    "role": "Gerente de Projetos",
+    "company": "TechSolutions Brasil",
+    "initials": "AC",
+    "text": "O Taskflow transformou a forma como nossa equipe se organiza. Reduzimos o tempo de reuniões em 40% porque agora todos têm visibilidade total das tarefas.",
+    "rating": 5
+  },
+  {
+    "id": 2,
+    "name": "Ricardo Oliveira",
+    "role": "CTO",
+    "company": "Inovare Digital",
+    "initials": "RO",
+    "text": "Já testamos diversas ferramentas, mas nenhuma ofereceu a flexibilidade do Taskflow. A integração com nosso fluxo de trabalho foi instantânea.",
+    "rating": 5
+  },
+  {
+    "id": 3,
+    "name": "Fernanda Lima",
+    "role": "Coordenadora de Marketing",
+    "company": "CreativeHub",
+    "initials": "FL",
+    "text": "Minha equipe adora a interface intuitiva. Conseguimos acompanhar campanhas, prazos e entregas em um só lugar. Recomendo muito!",
+    "rating": 5
+  },
+  {
+    "id": 4,
+    "name": "Bruno Castanheira",
+    "role": "Diretor de Operações",
+    "company": "LogiMax Logística",
+    "initials": "BC",
+    "text": "A visão em quadros e a automação de status nos pouparam horas de trabalho manual por semana. O suporte ao cliente também é excelente.",
+    "rating": 4
+  },
+  {
+    "id": 5,
+    "name": "Juliana Torres",
+    "role": "Líder de Desenvolvimento",
+    "company": "CodeCraft",
+    "initials": "JT",
+    "text": "Usamos o Taskflow para gerenciar sprints e releases. Os relatórios automáticos facilitaram muito nossa retrospectiva.",
+    "rating": 5
+  },
+  {
+    "id": 6,
+    "name": "Marcos Vinícius Souza",
+    "role": "CEO",
+    "company": "StartUp Flow",
+    "initials": "MV",
+    "text": "Para uma startup como a nossa, ter uma ferramenta acessível e poderosa faz toda a diferença. O Taskflow cresceu junto com a gente.",
+    "rating": 4
+  }
+]

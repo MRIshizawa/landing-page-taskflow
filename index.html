@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taskflow — Gerenciador de Tarefas de Equipe</title>
+  <meta name="description" content="Taskflow é a plataforma de produtividade para equipes que querem organizar tarefas, colaborar em tempo real e entregar resultados com eficiência." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Taskflow — Página inicial">
+        <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+          <rect rx="8" width="32" height="32" fill="url(#logo-grad)"/>
+          <path d="M9 17l4 4 10-10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <defs><linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+        </svg>
+        <span class="logo-text">Taskflow</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu de navegação">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#funcionalidades" class="nav-link">Funcionalidades</a></li>
+          <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+          <li><a href="#demo" class="nav-link">Solicitar Demo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-badge">🚀 Novo: Automações Inteligentes</span>
+          <h1 class="hero-title">Organize sua equipe.<br/><span class="gradient-text">Entregue resultados.</span></h1>
+          <p class="hero-subtitle">Taskflow é a plataforma de produtividade que une gestão de tarefas, colaboração em tempo real e relatórios automáticos em um só lugar.</p>
+          <div class="hero-actions">
+            <a href="#demo" class="btn btn-primary">Solicitar Demonstração</a>
+            <a href="#funcionalidades" class="btn btn-outline">Ver Funcionalidades</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric"><strong>12k+</strong><span>Equipes ativas</span></div>
+            <div class="metric"><strong>98%</strong><span>Satisfação</span></div>
+            <div class="metric"><strong>40%</strong><span>Mais produtividade</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card card-1">
+            <div class="mini-bar"></div><div class="mini-bar short"></div>
+            <div class="mini-row"><span class="dot green"></span><span class="mini-bar tiny"></span></div>
+            <div class="mini-row"><span class="dot yellow"></span><span class="mini-bar tiny"></span></div>
+            <div class="mini-row"><span class="dot purple"></span><span class="mini-bar tiny"></span></div>
+          </div>
+          <div class="hero-card card-2">
+            <div class="mini-avatar-group">
+              <span class="mini-avatar" style="background:#6366f1">A</span>
+              <span class="mini-avatar" style="background:#8b5cf6">B</span>
+              <span class="mini-avatar" style="background:#a78bfa">C</span>
+            </div>
+            <div class="mini-bar"></div>
+            <div class="mini-progress"><div class="mini-progress-fill"></div></div>
+          </div>
+          <div class="hero-card card-3">
+            <span class="mini-check">✓</span>
+            <span class="mini-label">Sprint finalizada!</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FUNCIONALIDADES (TABS) ========== -->
+    <section class="features" id="funcionalidades">
+      <div class="container">
+        <h2 class="section-title">Funcionalidades Poderosas</h2>
+        <p class="section-subtitle">Tudo o que sua equipe precisa para trabalhar melhor, em um único lugar.</p>
+
+        <div class="tabs-wrapper">
+          <div role="tablist" aria-label="Funcionalidades do Taskflow" class="tab-list" id="tab-list">
+            <button role="tab" aria-selected="true" aria-controls="panel-quadros" id="tab-quadros" class="tab-btn active" tabindex="0">
+              <span class="tab-icon">📋</span> Quadros
+            </button>
+            <button role="tab" aria-selected="false" aria-controls="panel-automacoes" id="tab-automacoes" class="tab-btn" tabindex="-1">
+              <span class="tab-icon">⚡</span> Automações
+            </button>
+            <button role="tab" aria-selected="false" aria-controls="panel-relatorios" id="tab-relatorios" class="tab-btn" tabindex="-1">
+              <span class="tab-icon">📊</span> Relatórios
+            </button>
+            <button role="tab" aria-selected="false" aria-controls="panel-integracao" id="tab-integracao" class="tab-btn" tabindex="-1">
+              <span class="tab-icon">🔗</span> Integrações
+            </button>
+          </div>
+
+          <div id="panel-quadros" role="tabpanel" aria-labelledby="tab-quadros" class="tab-panel active" tabindex="0">
+            <div class="panel-content">
+              <div class="panel-text">
+                <h3>Visualize seu trabalho em quadros flexíveis</h3>
+                <p>Arraste e solte tarefas entre colunas personalizáveis. Crie fluxos de trabalho que se adaptam à sua equipe, não o contrário.</p>
+                <ul class="feature-list">
+                  <li>Kanban, lista e calendário</li>
+                  <li>Campos personalizáveis</li>
+                  <li>Filtros e agrupamentos avançados</li>
+                </ul>
+              </div>
+              <div class="panel-visual" aria-hidden="true">
+                <div class="mock-board">
+                  <div class="mock-col"><div class="mock-col-header">A fazer</div><div class="mock-card-item"></div><div class="mock-card-item"></div></div>
+                  <div class="mock-col"><div class="mock-col-header">Em progresso</div><div class="mock-card-item accent"></div></div>
+                  <div class="mock-col"><div class="mock-col-header">Concluído</div><div class="mock-card-item done"></div><div class="mock-card-item done"></div><div class="mock-card-item done"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-automacoes" role="tabpanel" aria-labelledby="tab-automacoes" class="tab-panel" tabindex="0" hidden>
+            <div class="panel-content">
+              <div class="panel-text">
+                <h3>Automatize tarefas repetitivas</h3>
+                <p>Crie regras simples que movem cartões, enviam notificações e atualizam status automaticamente.</p>
+                <ul class="feature-list">
+                  <li>Regras "Quando → Então"</li>
+                  <li>Templates de automação prontos</li>
+                  <li>Webhooks e API aberta</li>
+                </ul>
+              </div>
+              <div class="panel-visual" aria-hidden="true">
+                <div class="mock-automation">
+                  <div class="auto-rule"><span class="auto-when">Quando</span> status muda para "Concluído"</div>
+                  <div class="auto-arrow">↓</div>
+                  <div class="auto-rule"><span class="auto-then">Então</span> notificar gerente + arquivar cartão</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-relatorios" role="tabpanel" aria-labelledby="tab-relatorios" class="tab-panel" tabindex="0" hidden>
+            <div class="panel-content">
+              <div class="panel-text">
+                <h3>Relatórios que geram ação</h3>
+                <p>Dashboards em tempo real para acompanhar a produtividade, gargalos e desempenho da equipe.</p>
+                <ul class="feature-list">
+                  <li>Gráficos de burndown e velocity</li>
+                  <li>Exportação em PDF e CSV</li>
+                  <li>Relatórios agendados por e-mail</li>
+                </ul>
+              </div>
+              <div class="panel-visual" aria-hidden="true">
+                <div class="mock-chart">
+                  <div class="chart-bar" style="--h:70%"></div>
+                  <div class="chart-bar" style="--h:85%"></div>
+                  <div class="chart-bar" style="--h:60%"></div>
+                  <div class="chart-bar" style="--h:95%"></div>
+                  <div class="chart-bar" style="--h:75%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-integracao" role="tabpanel" aria-labelledby="tab-integracao" class="tab-panel" tabindex="0" hidden>
+            <div class="panel-content">
+              <div class="panel-text">
+                <h3>Conecte com suas ferramentas favoritas</h3>
+                <p>Integre com Slack, GitHub, Google Drive, Figma e dezenas de outros apps que sua equipe já usa.</p>
+                <ul class="feature-list">
+                  <li>+50 integrações nativas</li>
+                  <li>Zapier e Make compatível</li>
+                  <li>SSO e SAML para empresas</li>
+                </ul>
+              </div>
+              <div class="panel-visual" aria-hidden="true">
+                <div class="mock-integrations">
+                  <span class="integration-icon">📧</span>
+                  <span class="integration-icon">💬</span>
+                  <span class="integration-icon">🗂️</span>
+                  <span class="integration-icon">🎨</span>
+                  <span class="integration-icon">⚙️</span>
+                  <span class="integration-icon">📁</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== DEPOIMENTOS (CAROUSEL) ========== -->
+    <section class="testimonials" id="depoimentos">
+      <div class="container">
+        <h2 class="section-title">O que nossos clientes dizem</h2>
+        <p class="section-subtitle">Mais de 12.000 equipes já transformaram sua produtividade com o Taskflow.</p>
+
+        <div class="carousel-wrapper">
+          <button class="carousel-btn prev" id="carousel-prev" aria-label="Depoimento anterior">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 19l-7-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="carousel-track-container">
+            <div class="carousel-track" id="carousel-track" aria-live="polite" aria-atomic="true">
+              <!-- Cards are injected by JS from feedback.json -->
+            </div>
+          </div>
+
+          <button class="carousel-btn next" id="carousel-next" aria-label="Próximo depoimento">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+
+        <div class="carousel-dots" id="carousel-dots" role="group" aria-label="Navegar depoimentos">
+          <!-- Dots injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SOLICITAR DEMONSTRAÇÃO (FORM) ========== -->
+    <section class="demo-section" id="demo">
+      <div class="container">
+        <div class="demo-grid">
+          <div class="demo-info">
+            <h2 class="section-title left">Solicitar Demonstração</h2>
+            <p>Preencha o formulário e nossa equipe entrará em contato para agendar uma demonstração personalizada do Taskflow.</p>
+            <ul class="demo-benefits">
+              <li><span class="benefit-icon">✓</span> Setup em menos de 5 minutos</li>
+              <li><span class="benefit-icon">✓</span> 14 dias grátis, sem cartão de crédito</li>
+              <li><span class="benefit-icon">✓</span> Suporte dedicado na implantação</li>
+            </ul>
+          </div>
+
+          <form class="demo-form" id="demo-form" novalidate>
+            <div class="form-group">
+              <label for="field-nome">Nome completo <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="field-nome" name="nome" required autocomplete="name" aria-describedby="error-nome" placeholder="Seu nome completo" />
+              <span class="field-error" id="error-nome" role="alert" aria-live="assertive"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="field-email">E-mail corporativo <span class="required" aria-hidden="true">*</span></label>
+              <input type="email" id="field-email" name="email" required autocomplete="email" aria-describedby="error-email" placeholder="voce@empresa.com" />
+              <span class="field-error" id="error-email" role="alert" aria-live="assertive"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="field-telefone">Telefone</label>
+                <input type="tel" id="field-telefone" name="telefone" autocomplete="tel" aria-describedby="error-telefone" placeholder="(11) 99999-9999" />
+                <span class="field-error" id="error-telefone" role="alert" aria-live="assertive"></span>
+              </div>
+              <div class="form-group">
+                <label for="field-cpf">CPF <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="field-cpf" name="cpf" required inputmode="numeric" aria-describedby="error-cpf" placeholder="000.000.000-00" maxlength="14" />
+                <span class="field-error" id="error-cpf" role="alert" aria-live="assertive"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="field-empresa">Empresa <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="field-empresa" name="empresa" required autocomplete="organization" aria-describedby="error-empresa" placeholder="Nome da empresa" />
+              <span class="field-error" id="error-empresa" role="alert" aria-live="assertive"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="field-mensagem">Mensagem (opcional)</label>
+              <textarea id="field-mensagem" name="mensagem" rows="3" aria-describedby="error-mensagem" placeholder="Conte-nos sobre sua equipe e necessidades..."></textarea>
+              <span class="field-error" id="error-mensagem" role="alert" aria-live="assertive"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit" id="btn-submit">Solicitar Demonstração</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">Taskflow</span>
+        <p>Produtividade para equipes que entregam resultados.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#funcionalidades">Funcionalidades</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#demo">Contato</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Taskflow. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="toast-icon">✓</span>
+    <span class="toast-message" id="toast-message"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
